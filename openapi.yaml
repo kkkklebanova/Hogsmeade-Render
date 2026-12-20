@@ -4,7 +4,7 @@ info:
   version: 1.0.0
   description: REST API книжного и зельеварного магазина Хогсмид.
 servers:
-  - url: https://YOUR-RENDER-SERVICE.onrender.com/api/v1
+  - url: https://hogsmeade-render.vercel.app/api/v1
 components:
   securitySchemes:
     UserId:
