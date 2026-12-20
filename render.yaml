@@ -20,8 +20,6 @@ services:
   - type: web
     name: hogsmeade-swagger
     runtime: static
-    plan: free
-    region: oregon
     staticPublishPath: ./swagger
 
 databases:
